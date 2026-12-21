@@ -197,6 +197,14 @@ const cafeConfig = {
   footer: {
     blurb: "Specialty coffee, morning bakes and slow conversations.",
   },
+
+  // ── Credits (the web developer behind this demo) ─────────────────────────
+  credits: {
+    developer: "Camill B.",
+    label: "Demo website developed by",
+    url: "", // optional: portfolio or contact link
+    photoCredit: "Sample photography via Unsplash.",
+  },
 };
 
 export default cafeConfig;

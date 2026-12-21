@@ -2,7 +2,12 @@ import cafeConfig, { fullName } from "@/data/cafeConfig";
 import { FacebookIcon, InstagramIcon } from "./ui/SocialIcons";
 
 export default function Footer() {
-  const { name, nameSuffix, tagline, nav, visit, footer } = cafeConfig;
+  const { name, nameSuffix, tagline, nav, visit, footer, credits } = cafeConfig;
+  const developer = credits?.developer
+    ? credits.url
+      ? <a href={credits.url} target="_blank" rel="noopener noreferrer" className="font-medium text-cream underline-offset-4 hover:underline">{credits.developer}</a>
+      : <span className="font-medium text-cream">{credits.developer}</span>
+    : null;
   const year = new Date().getFullYear();
 
   return (
@@ -89,6 +94,11 @@ export default function Footer() {
           <p className="text-sm leading-relaxed text-cream/70">
             Unofficial website concept created for presentation purposes only. This is not the official website of{" "}
             {fullName.replace(/\.$/, "")}.
+            {developer && (
+              <span className="mt-1 block">
+                {credits.label} {developer}
+              </span>
+            )}
           </p>
         </div>
 
@@ -96,7 +106,15 @@ export default function Footer() {
           <p>
             © {year} {fullName.replace(/\.$/, "")}. All rights reserved.
           </p>
-          <p>Sample photography via Unsplash.</p>
+          <p>
+            {developer && (
+              <>
+                {credits.label} {developer}
+                <span className="mx-2" aria-hidden>·</span>
+              </>
+            )}
+            {credits?.photoCredit}
+          </p>
         </div>
       </div>
     </footer>
