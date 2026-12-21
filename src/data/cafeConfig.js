@@ -184,7 +184,7 @@ const cafeConfig = {
       { days: "Saturday", time: "8:00 AM – 8:00 PM" },
       { days: "Sunday", time: "8:00 AM – 4:00 PM" },
     ],
-    phone: { display: "0917 000 1234", tel: "+639170001234" }, // SAMPLE number
+    phone: { display: "0900 000 0000", tel: "+639000000000" }, // SAMPLE number
     email: "hello@halfmooncoffee.example", // SAMPLE — "" to hide
     facebook: { label: "Halfmoon Coffee Co.", url: "https://www.facebook.com/" },
     instagram: { label: "@halfmoon.sample", url: "https://www.instagram.com/" },
